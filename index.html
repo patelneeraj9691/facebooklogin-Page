@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facebook Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f0f2f5;
+}
+
+.container{
+    width:1000px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+
+.logo{
+    width:80px;
+    margin-bottom:10px;
+}
+
+.left h1{
+    color:#1877f2;
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.left p{
+    font-size:28px;
+    color:#1c1e21;
+}
+
+.right{
+    width:400px;
+}
+
+.form-box{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+input{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #dddfe2;
+    border-radius:6px;
+    font-size:16px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#1877f2;
+}
+
+.login-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:6px;
+    background:#1877f2;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.login-btn:hover{
+    background:#166fe5;
+}
+
+.forgot{
+    display:block;
+    text-align:center;
+    margin:15px 0;
+    text-decoration:none;
+    color:#1877f2;
+}
+
+hr{
+    border:none;
+    border-top:1px solid #ddd;
+    margin:20px 0;
+}
+
+.create-btn{
+    display:block;
+    margin:auto;
+    padding:14px 20px;
+    border:none;
+    border-radius:6px;
+    background:#42b72a;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+}
+
+.create-btn:hover{
+    background:#36a420;
+}
+@media (max-width:800px)
+{
+    .left{
+        display: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ69G-IMmcsMTp81hUKvNpKanBt89Chcre3xw&s" alt="">
+
+        <h1>facebook</h1>
+
+        <p>
+           Explore the things you love.
+        </p>
+
+    </div>
+
+    <div class="right">
+
+        <div class="form-box">
+
+            <input type="text"
+            placeholder="Email address or phone number">
+
+            <input type="password"
+            placeholder="Password">
+
+            <button class="login-btn">
+                Log In
+            </button>
+
+            <a href="#" class="forgot">
+                Forgotten password?
+            </a>
+
+            <hr>
+
+            <button class="create-btn">
+                Create New Account
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
